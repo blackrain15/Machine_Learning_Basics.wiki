@@ -1,3 +1,5 @@
+# Machine Learning : A Journey towards an Automated and Connected World
+
 The project intends to implement some of the widely used regression and classification algorithms from scratch using Python. This is a platform of collaboration to fine-tune the algorithms even further to optimize performance and accuracy. The code that I have developed can be leveraged across different use cases of Machine learning with necessary customization. This is contribution to the open source community in the space of Machine Learning to learn and grow together and aim for a future driven by AI and Machine learning. <BR>
 
 Some of the implementations checked in the repository can be referred from the below links:
